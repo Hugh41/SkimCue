@@ -1,0 +1,35 @@
+{
+  "layers_output_input": {
+    "report": [
+      12,
+      16
+    ],
+    "command": [
+      12,
+      16
+    ],
+    "team": [
+      12,
+      14
+    ],
+    "combine": [
+      24,
+      36
+    ],
+    "output": [
+      1,
+      24
+    ]
+  },
+  "shortlist_limit": 4,
+  "ip_bytes": {
+    "grant": 41,
+    "report": 81,
+    "full": 57,
+    "renew": 41
+  },
+  "model": "experiments/skimcue_neural_rank_20261126/model.npz",
+  "training_code": "code/maintenance/run_skimcue_neural_rank_20261126.py",
+  "packet_codec": "code/pinn/joint_scale_sim.py",
+  "model_sha256": "ac36566cd7d571e3f12b0d7641751b35e66c54c7982d2aa4f0e69d4c64bab5f0"
+}

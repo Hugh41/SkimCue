@@ -1,0 +1,60 @@
+{
+  "protocol": "refined-basin-paid-report-v1",
+  "registration_date": "2026-12-08",
+  "history_keys": [19652000, 19652001],
+  "suffix_repetitions": [0, 1, 2, 3],
+  "arms": ["none", "masked", "content", "cao"],
+  "mission_count": 32,
+  "horizon_s": 24,
+  "source_window_fraction": [0.2, 0.75],
+  "source_transition_fraction": 0.45,
+  "source_peak": 1.5,
+  "source_sigma_m": 0.25,
+  "branch": {
+    "registered_time_s": 12.256,
+    "rule": "Switch at the first plant and service tick at or after the original registered time. Execute a common decision at that boundary.",
+    "native_boundary_s": 12.3,
+    "registered_recipients": [1, 1],
+    "recipient_selection": "Use the recipient frozen for each original public-state history, indexed in the new four-vessel fleet.",
+    "acquisition_attempts": 1
+  },
+  "basin": {
+    "extent_m": 6,
+    "vessel_ids": [0, 2, 6, 7],
+    "deployment_xy_m": [[0.5, 0.5], [0.5, 5.5], [5.5, 0.5], [5.5, 5.5]],
+    "physics_step_ms": 10,
+    "plant_service_tick_ms": 50
+  },
+  "communication": {
+    "quota_bit_s": 1800,
+    "link_bit_s": 32000,
+    "propagation_s": 0.04,
+    "loss": 0.1,
+    "report_noise_sd": 0.015,
+    "validity_s": 3,
+    "IP_bytes": {"grant": 41, "report": 81, "full": 57, "renew": 41}
+  },
+  "policy": {
+    "prefix": "Refined-basin SkimCue selector, identical in every arm until the boundary",
+    "shared_suffix": "Refined-basin SkimCue score with uplink candidates excluded",
+    "none": "No new report.",
+    "masked": "One paid grant/report at the common decision; withhold diagnostic payload from the gateway.",
+    "content": "Identical paid grant/report; pass a delivered payload to the gateway at arrival.",
+    "cao": "Use the registered relative-value table, eligibility and exclusive poll rule; use the common command selector when the table chooses no poll."
+  },
+  "matching": "Same measured pose, motor, field, capacity, public and queued prefix; pre-branch random keys omit arm and suffix index. Suffix uses the shared channel and sensor key namespace indexed by history, repetition, and event identity. No retries for a paid report.",
+  "byte_price": 0.0003,
+  "estimands": [
+    ["content", "masked"], ["content", "none"], ["masked", "none"], ["cao", "none"]
+  ],
+  "endpoints": "Trapezoidal time integral of remaining field mass plus price times all emitted suffix IP bytes, and suffix recovered mass from capacity change. Terminal field mass is separate. Compute mean of each within-future difference within each history.",
+  "qualification": {
+    "query_cpu_ms": 10,
+    "query_wall_ms": 50,
+    "fixed_second_cpu_ms": 20,
+    "max_tilt_deg": 65,
+    "min_body_height_m": -0.1,
+    "bounds_margin_m": 0.15,
+    "requirements": "Complete the full horizon, conserve mass, respect quota, admit only causal reports and unexpired propulsion, and observe no projected hull overlap. Timing failures stay in the result."
+  }
+}

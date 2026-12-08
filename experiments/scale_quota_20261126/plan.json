@@ -1,0 +1,117 @@
+{
+  "seeds": [
+    19682600,
+    19682601,
+    19682602,
+    19682603,
+    19682604,
+    19682605,
+    19682606,
+    19682607
+  ],
+  "cases": [
+    {
+      "name": "N4_B1024",
+      "N": 4,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1024,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true,
+      "source_count": 2
+    },
+    {
+      "name": "N4_B1800",
+      "N": 4,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true,
+      "source_count": 2
+    },
+    {
+      "name": "N8_B1024",
+      "N": 8,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1024,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true,
+      "source_count": 2
+    },
+    {
+      "name": "N8_B1800",
+      "N": 8,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true,
+      "source_count": 2
+    },
+    {
+      "name": "N16_B1024",
+      "N": 16,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1024,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true,
+      "source_count": 2
+    },
+    {
+      "name": "N16_B1800",
+      "N": 16,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true,
+      "source_count": 2
+    }
+  ],
+  "arms": [
+    "joint",
+    "separated"
+  ],
+  "missions": 96,
+  "frozen_scale_plan": "9685bd26e6229e93fa890954aff7740a07f2cb280e817e2779abb453aa6e55f0",
+  "host": "Linux x86-64 (AMD Ryzen 9 9950X, 16 cores)",
+  "system": "Linux x86-64",
+  "runtime": "CPython 3.11.15",
+  "numpy": "1.26.4",
+  "workers": 2,
+  "threads": 1,
+  "nice": 10,
+  "plan_scope": "Same fixed two-source numerical engine and unchanged original policies. Six cells with up to 16 robots. Relative per-seed effects of joint minus separated within each cell. Bonferroni two-sided 95% t intervals over six cells times two endpoints (J and terminal mass). CPU and emitted bytes descriptive. New cohort; never pooled with the earlier 72 missions.",
+  "qualification": "Complete first mission, all packet/causal/storage/expiry checks, query CPU <=10 ms, fixed-second CPU <=20 ms and query wall time <=50 ms. Preserve all outcomes.",
+  "files_sha256": {
+    "code/pinn/joint_event_kernel.py": "9d44ae03b75c5df271973baef5dead736bad5923a2b3d127c8f4563ceed2d1ce",
+    "code/pinn/joint_event_sim.py": "0fd57f13e5e1c081badc57b07b33450f852c320f3b1956d55bfdf07c5917b3aa",
+    "code/pinn/joint_event_study.py": "7e00171ffbf9033fb5b6f3b1a693358a5efa9ce826ba3461be2d9bb11d8cb998",
+    "code/maintenance/register_joint_event.py": "f79ae09f1db09ffdb9d5f6b5435a598b5808e60d5f6266140756e30b198b18d0",
+    "code/tests/test_joint_event.py": "f9930fe91c590b578c3b30d4a3efa5126e1bbb5d9aa2fe875257b248a60a33c8",
+    "code/scripts/mass_cleanup.py": "9d54a6ddc3db89743c29f493430028f4614cb989f4ce2562d8b24bd9627f3cce",
+    "code/scripts/robot_model.py": "dc60246144796821e7b0a4140af1fe1bd5b36dfccac0bb5319791f8ff261de6f",
+    "code/scripts/run_unified_v31.py": "bf29da10559725c5984f07fcfce018df16d7cba71c304aa91750375ee4e428b3",
+    "code/scripts/run_wire_closed_loop.py": "f70f776fa64f14b37f4b801ef95d3559d76d09b55407a3db1cff97876d9eb6d6",
+    "code/pinn/joint_scale_sim.py": "50a6e03a8c8e2987a6e91cc367b9e2377ad2d05f7498316929e890f08cdaa6ca",
+    "code/pinn/joint_scale_study.py": "a421a879758bce3a4235b34f52472ed5d88eef3a07449224b380e300f07910e6",
+    "code/maintenance/run_scale_quota_20261126.py": "c93b0f623d823f59685738da15a7829932a929f726f0fa2dd27496ec4f0346e9"
+  },
+  "affinity": "0-18",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "numba": "0.61.2",
+    "llvmlite": "0.44.0"
+  },
+  "public_source_commit": "928e1d49e65e4920ec0754ec02dd07567ae9ba48"
+}

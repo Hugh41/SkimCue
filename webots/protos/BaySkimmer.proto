@@ -1,0 +1,57 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "WhiteCatamaranBody.proto"
+PROTO BaySkimmer [
+  field SFVec3f translation 0 0 0.018
+  field SFRotation rotation 0 0 1 0
+  field SFString name "Skimmer"
+] {
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    children [
+      WhiteCatamaranBody {}
+      Pose {
+        translation 0.321 0 0.047
+        children [
+          Shape { appearance PBRAppearance { baseColor 0.07 0.09 0.095 roughness 0.71 }
+                  geometry Box { size 0.14 0.115 0.018 } }
+          Pose { translation 0.071 0 -0.003 children [
+            Shape { appearance PBRAppearance { baseColor 0.45 0.50 0.52 metalness 0.64 roughness 0.38 }
+                    geometry Box { size 0.013 0.134 0.037 } }
+          ] }
+          Pose { translation 0 0.061 0.008 children [
+            Shape { appearance PBRAppearance { baseColor 0.53 0.57 0.59 metalness 0.52 roughness 0.43 }
+                    geometry Box { size 0.146 0.010 0.022 } }
+          ] }
+          Pose { translation 0 -0.061 0.008 children [
+            Shape { appearance PBRAppearance { baseColor 0.53 0.57 0.59 metalness 0.52 roughness 0.43 }
+                    geometry Box { size 0.146 0.010 0.022 } }
+          ] }
+        ]
+      }
+    ]
+    boundingObject Group {
+      children [
+        Pose { translation -0.015 0.132 -0.025 children [ Box { size 0.68 0.106 0.103 } ] }
+        Pose { translation -0.015 -0.132 -0.025 children [ Box { size 0.68 0.106 0.103 } ] }
+      ]
+    }
+    immersionProperties [
+      ImmersionProperties {
+        fluidName "bay"
+        referenceArea "xyz-projected area"
+        dragForceCoefficients 0 0 0.38
+        dragTorqueCoefficients 0.08 0.12 0.02
+        viscousResistanceTorqueCoefficient 0.05
+      }
+    ]
+    physics Physics {
+      density -1
+      mass 8.4
+      centerOfMass [ -0.04 0 -0.05 ]
+      inertiaMatrix [ 0.17 0.35 0.47, 0 0 0 ]
+      damping Damping { linear 0.025 angular 0.12 }
+    }
+  }
+}

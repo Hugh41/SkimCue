@@ -1,0 +1,138 @@
+{
+  "step_ms": 10,
+  "minimum_moving_speed_m_s": 0.05,
+  "before": {
+    "skimcue": {
+      "moving": {
+        "samples": 3748,
+        "median_deg": 6.3041445013306205,
+        "p95_deg": 18.03748322800866,
+        "reverse_percent": 0.0
+      },
+      "moving_enabled": {
+        "samples": 2482,
+        "median_deg": 5.480867435781494,
+        "p95_deg": 15.729538569865662,
+        "reverse_percent": 0.0
+      }
+    },
+    "ask-type": {
+      "moving": {
+        "samples": 3290,
+        "median_deg": 4.9526017276663215,
+        "p95_deg": 27.757117172327,
+        "reverse_percent": 0.0
+      },
+      "moving_enabled": {
+        "samples": 1529,
+        "median_deg": 4.694932008391753,
+        "p95_deg": 20.053015366289078,
+        "reverse_percent": 0.0
+      }
+    }
+  },
+  "after": {
+    "skimcue": {
+      "moving": {
+        "samples": 2951,
+        "median_deg": 4.427798505289481,
+        "p95_deg": 17.561546598866634,
+        "reverse_percent": 0.0
+      },
+      "moving_enabled": {
+        "samples": 2076,
+        "median_deg": 4.627004814996759,
+        "p95_deg": 14.716613417784277,
+        "reverse_percent": 0.0
+      }
+    },
+    "ask-type": {
+      "moving": {
+        "samples": 3028,
+        "median_deg": 5.234387751933238,
+        "p95_deg": 28.071517737665832,
+        "reverse_percent": 0.0
+      },
+      "moving_enabled": {
+        "samples": 1706,
+        "median_deg": 5.164137687853517,
+        "p95_deg": 20.160583126186303,
+        "reverse_percent": 0.0
+      }
+    }
+  },
+  "paired": {
+    "skimcue": {
+      "initial_mass": 21.89318984034291,
+      "released": 9.071023950268359,
+      "cumulative_burden": 1055.7468703455863,
+      "terminal_mass": 16.50324414471755,
+      "collected": 14.460969645893801,
+      "balance_error": 8.171241461241152e-14,
+      "minimum_center_spacing_m": 1.6621134817618937,
+      "projected_hull_overlap_steps": 0,
+      "task_bytes": 2491
+    },
+    "ask-type": {
+      "initial_mass": 21.89318984034291,
+      "released": 9.071023950268359,
+      "cumulative_burden": 1083.9223036518822,
+      "terminal_mass": 16.840437046347155,
+      "collected": 14.123776744264209,
+      "balance_error": 9.592326932761353e-14,
+      "minimum_center_spacing_m": 1.6534262506650519,
+      "projected_hull_overlap_steps": 0,
+      "task_bytes": 4325
+    }
+  },
+  "prescribed": {
+    "held": {
+      "initial_mass": 2.7885201921047087,
+      "released": 0.8200000000000002,
+      "cumulative_burden": 68.85934139047808,
+      "terminal_mass": 3.093601654401696,
+      "collected": 0.5149185377030135,
+      "balance_error": 5.551115123125783e-16,
+      "minimum_center_spacing_m": 1.5818181818181818,
+      "projected_hull_overlap_steps": 0,
+      "middle_collected": 0.23667264863486548,
+      "switch_s": null
+    },
+    "early": {
+      "initial_mass": 2.7885201921047087,
+      "released": 0.8200000000000002,
+      "cumulative_burden": 67.47352583283995,
+      "terminal_mass": 2.892679842073592,
+      "collected": 0.7158403500311176,
+      "balance_error": 5.551115123125783e-16,
+      "minimum_center_spacing_m": 1.5818181818181818,
+      "projected_hull_overlap_steps": 0,
+      "middle_collected": 0.37418568573549393,
+      "switch_s": 6.4
+    },
+    "delayed": {
+      "initial_mass": 2.7885201921047087,
+      "released": 0.8200000000000002,
+      "cumulative_burden": 68.85925679116205,
+      "terminal_mass": 3.0935772959839425,
+      "collected": 0.5149428961207674,
+      "balance_error": 9.992007221626409e-16,
+      "minimum_center_spacing_m": 1.5818181818181818,
+      "projected_hull_overlap_steps": 0,
+      "middle_collected": 0.23668856717366493,
+      "switch_s": 13.44
+    },
+    "limited": {
+      "initial_mass": 2.7885201921047087,
+      "released": 0.8200000000000002,
+      "cumulative_burden": 68.8258658181056,
+      "terminal_mass": 3.078362427860456,
+      "collected": 0.5301577642442525,
+      "balance_error": -3.3306690738754696e-16,
+      "minimum_center_spacing_m": 1.5818181818181818,
+      "projected_hull_overlap_steps": 0,
+      "middle_collected": 0.16,
+      "switch_s": 6.4
+    }
+  }
+}

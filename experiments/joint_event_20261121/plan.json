@@ -1,0 +1,184 @@
+{
+  "created": 1795254403.442946,
+  "scope": "New exploratory joint upload/update/reassignment prototype and scalable averaged-gait engine. Not a revised/fake success of the prior fixed4robot trials. Old default/models/statistical data untouched.",
+  "seeds": [
+    19643300,
+    19643301,
+    19643302,
+    19643303,
+    19643304,
+    19643305
+  ],
+  "pilot_seeds": [
+    19643100,
+    19643101,
+    19643102
+  ],
+  "cases": [
+    {
+      "name": "N4_L3_T20_B3000_p0.1_o0_d1",
+      "N": 4,
+      "L": 3.0,
+      "T": 20.0,
+      "B": 3000,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N4_L3_T20_B1800_p0.1_o0_d1",
+      "N": 4,
+      "L": 3.0,
+      "T": 20.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N4_L3_T20_B1024_p0.1_o0_d1",
+      "N": 4,
+      "L": 3.0,
+      "T": 20.0,
+      "B": 1024,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N4_L3_T20_B1800_p0.3_o0_d1",
+      "N": 4,
+      "L": 3.0,
+      "T": 20.0,
+      "B": 1800,
+      "loss": 0.3,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N4_L3_T20_B1800_p0.1_o1_d1",
+      "N": 4,
+      "L": 3.0,
+      "T": 20.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": true,
+      "dynamic": true
+    },
+    {
+      "name": "N4_L3_T20_B1800_p0.1_o0_d0",
+      "N": 4,
+      "L": 3.0,
+      "T": 20.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": false
+    },
+    {
+      "name": "N8_L6_T60_B3000_p0.1_o0_d1",
+      "N": 8,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 3000,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N8_L6_T60_B1800_p0.1_o0_d1",
+      "N": 8,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N8_L6_T60_B1800_p0.3_o0_d1",
+      "N": 8,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1800,
+      "loss": 0.3,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N8_L6_T60_B1800_p0.1_o1_d1",
+      "N": 8,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": true,
+      "dynamic": true
+    },
+    {
+      "name": "N16_L9_T90_B3000_p0.1_o0_d1",
+      "N": 16,
+      "L": 9.0,
+      "T": 90.0,
+      "B": 3000,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N16_L9_T90_B3000_p0.3_o1_d1",
+      "N": 16,
+      "L": 9.0,
+      "T": 90.0,
+      "B": 3000,
+      "loss": 0.3,
+      "outage": true,
+      "dynamic": true
+    },
+    {
+      "name": "N4_L6_T60_B1800_p0.1_o0_d1",
+      "N": 4,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true
+    },
+    {
+      "name": "N16_L6_T60_B1800_p0.1_o0_d1",
+      "N": 16,
+      "L": 6.0,
+      "T": 60.0,
+      "B": 1800,
+      "loss": 0.1,
+      "outage": false,
+      "dynamic": true
+    }
+  ],
+  "modes": [
+    "periodic",
+    "age",
+    "separated",
+    "joint"
+  ],
+  "runs": 336,
+  "family": 6,
+  "df": 5,
+  "methods": "Same nominal causal16x16 field updater, receivedpose/cap/ACK histories and public reservations. Joint public preselection+<=21root triples plus timing. Two-stage synthetic observation/action recourse; no real unarrived sample,latentfield or unreported delivery used in decisions. Periodic/RR and age use .5s decision opportunities; separated fixes uncertainty/age report choice separately from task command. No NN/SOTA claim.",
+  "budgets": "Query CPU<=10ms/wall<=50ms,minimuminterval.5s thus atmosttwo queries/second. Include estimator,search,numericlogs,packetencoding/reservation in measuredquery. Setup/JITcharged,all first timings kept. Shared1024/1800/3000IPbits per fixedsecond,28Bheader,32kbpsserial,delay.04 plus .05s tickrounding,TTL3. Epoch/query monotonicity and paid bootstrap recorded. Actualemission cost only,conditionalpayload not charged ifgrantlost; all failed attempts count.",
+  "physics": "Separate prototype: inherited conservativeMassPlant stepping onds.125m,dt.05,averaged admissible robot motion,margin.25m,minsep.5m. Original fixed4engine dt.01/grid60/discretegait not claimedbitwise. SourceGaussian pulse amplitude.35,width.25,countmax(1,N/4),active .2T..75T; unknown current .03sin(t/10),.02cos(t/13). Centers/draws private seed,notpassedcontroller. Outage .35T..50T,unknowntogateway. Nominal control field omits source/current; reports updateit. No unloading.",
+  "statistics": "All336firstmissions no filtering/replacement. Six independentseedmeans of equal14-profile pairedrelativeJ andterminal changes;3refs x2endpoint family6 simultaneous95 Bonferroni-t,df5,exploratory only. Named support upperJ<0,upperterminal<=1%,bothall84queriesmissions qualify. Perprofilemeans/resourcepressure descriptive only; no favorable profiles elected or extra seeds. AbsoluteJ acrossdifferentareas notthe primary aggregate.",
+  "checks": "Rawhashes,actualcodec/window ledgers inclstartup,gen<=send<=arrival,queryonlyarriveddata,pointforecast conservative/zero-duration,opaque publicqueue snapshots,macro actioncounts,capacity/mass/expiry and inherited averaged gait replay. Demand saturation reported by budget deferrals as well as actual utilization; packet granularity prevents always100%.",
+  "files_sha256": {
+    "code/pinn/joint_event_kernel.py": "9d44ae03b75c5df271973baef5dead736bad5923a2b3d127c8f4563ceed2d1ce",
+    "code/pinn/joint_event_sim.py": "0fd57f13e5e1c081badc57b07b33450f852c320f3b1956d55bfdf07c5917b3aa",
+    "code/pinn/joint_event_study.py": "7e00171ffbf9033fb5b6f3b1a693358a5efa9ce826ba3461be2d9bb11d8cb998",
+    "code/maintenance/register_joint_event.py": "f79ae09f1db09ffdb9d5f6b5435a598b5808e60d5f6266140756e30b198b18d0",
+    "code/tests/test_joint_event.py": "f9930fe91c590b578c3b30d4a3efa5126e1bbb5d9aa2fe875257b248a60a33c8",
+    "code/scripts/mass_cleanup.py": "9d54a6ddc3db89743c29f493430028f4614cb989f4ce2562d8b24bd9627f3cce",
+    "code/scripts/robot_model.py": "dc60246144796821e7b0a4140af1fe1bd5b36dfccac0bb5319791f8ff261de6f",
+    "code/scripts/run_unified_v31.py": "bf29da10559725c5984f07fcfce018df16d7cba71c304aa91750375ee4e428b3",
+    "code/scripts/run_wire_closed_loop.py": "f70f776fa64f14b37f4b801ef95d3559d76d09b55407a3db1cff97876d9eb6d6"
+  }
+}

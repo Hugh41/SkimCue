@@ -1,0 +1,426 @@
+{
+  "missions": 32,
+  "pairs": 8,
+  "qualified": 32,
+  "hard_qualified": 32,
+  "reserved": 8,
+  "received": 6,
+  "consumed": 6,
+  "action_changes": 6,
+  "trajectory_changes": 3,
+  "admissible_at_consumption": 6,
+  "cao_requests": 88,
+  "cao_delivered": 71,
+  "improved_loss": {
+    "content-masked": 0,
+    "content-none": 0,
+    "masked-none": 0,
+    "cao-none": 0
+  },
+  "improved_removal": {
+    "content-masked": 0,
+    "content-none": 0,
+    "masked-none": 0,
+    "cao-none": 4
+  },
+  "by_history": {
+    "1": {
+      "content-masked": {
+        "A": 0.0,
+        "bytes": 0.0,
+        "J": 0.0,
+        "R": 0.0,
+        "terminal_mass": 0.0
+      },
+      "content-none": {
+        "A": 0.018942473531581072,
+        "bytes": 101.75,
+        "J": 0.0494674735315499,
+        "R": -0.002973360307034767,
+        "terminal_mass": 0.002973360307044537
+      },
+      "masked-none": {
+        "A": 0.018942473531581072,
+        "bytes": 101.75,
+        "J": 0.0494674735315499,
+        "R": -0.002973360307034767,
+        "terminal_mass": 0.002973360307044537
+      },
+      "cao-none": {
+        "A": 0.0004839870056230211,
+        "bytes": 1102.25,
+        "J": 0.3311589870056224,
+        "R": 0.0006519263246289597,
+        "terminal_mass": -0.0006519263246289597
+      }
+    },
+    "2": {
+      "content-masked": {
+        "A": 0.021682807623747635,
+        "bytes": 18.75,
+        "J": 0.02730780762374252,
+        "R": -0.004099261777408492,
+        "terminal_mass": 0.0040992617774078255
+      },
+      "content-none": {
+        "A": 0.035939942181030915,
+        "bytes": 136.5,
+        "J": 0.07688994218104028,
+        "R": -0.0069210450629870746,
+        "terminal_mass": 0.006921045062987297
+      },
+      "masked-none": {
+        "A": 0.01425713455728328,
+        "bytes": 117.75,
+        "J": 0.04958213455729776,
+        "R": -0.002821783285578583,
+        "terminal_mass": 0.002821783285579471
+      },
+      "cao-none": {
+        "A": 0.014257134557226436,
+        "bytes": 1220.0,
+        "J": 0.3802571345572545,
+        "R": -0.0028217832856007874,
+        "terminal_mass": 0.00282178328560434
+      }
+    }
+  },
+  "pairs_detail": [
+    {
+      "history": 1,
+      "future": 1,
+      "received": false,
+      "reservation": "reserved",
+      "consumed_at": null,
+      "commands_at_consumption": null,
+      "first_action_change": null,
+      "first_position_change": null,
+      "cao_requests": 11,
+      "cao_delivered": 8,
+      "contrasts": {
+        "content-masked": {
+          "A": 0.0,
+          "bytes": 0,
+          "J": 0.0,
+          "R": 0.0,
+          "terminal_mass": 0.0
+        },
+        "content-none": {
+          "A": 0.018942473531581072,
+          "bytes": 41,
+          "J": 0.031242473531563064,
+          "R": -0.002973360307034767,
+          "terminal_mass": 0.002973360307045425
+        },
+        "masked-none": {
+          "A": 0.018942473531581072,
+          "bytes": 41,
+          "J": 0.031242473531563064,
+          "R": -0.002973360307034767,
+          "terminal_mass": 0.002973360307045425
+        },
+        "cao-none": {
+          "A": 0.0004839870056230211,
+          "bytes": 1001,
+          "J": 0.3007839870056159,
+          "R": 0.0006519263246289597,
+          "terminal_mass": -0.0006519263246289597
+        }
+      }
+    },
+    {
+      "history": 1,
+      "future": 2,
+      "received": true,
+      "reservation": "reserved",
+      "consumed_at": 13.3,
+      "commands_at_consumption": 6,
+      "first_action_change": 16.3,
+      "first_position_change": null,
+      "cao_requests": 11,
+      "cao_delivered": 8,
+      "contrasts": {
+        "content-masked": {
+          "A": 0.0,
+          "bytes": 0,
+          "J": 0.0,
+          "R": 0.0,
+          "terminal_mass": 0.0
+        },
+        "content-none": {
+          "A": 0.018942473531581072,
+          "bytes": 122,
+          "J": 0.05554247353154551,
+          "R": -0.002973360307034767,
+          "terminal_mass": 0.0029733603070418724
+        },
+        "masked-none": {
+          "A": 0.018942473531581072,
+          "bytes": 122,
+          "J": 0.05554247353154551,
+          "R": -0.002973360307034767,
+          "terminal_mass": 0.0029733603070418724
+        },
+        "cao-none": {
+          "A": 0.0004839870056230211,
+          "bytes": 1082,
+          "J": 0.3250839870055984,
+          "R": 0.0006519263246289597,
+          "terminal_mass": -0.0006519263246289597
+        }
+      }
+    },
+    {
+      "history": 1,
+      "future": 3,
+      "received": true,
+      "reservation": "reserved",
+      "consumed_at": 13.3,
+      "commands_at_consumption": 6,
+      "first_action_change": 16.3,
+      "first_position_change": null,
+      "cao_requests": 11,
+      "cao_delivered": 9,
+      "contrasts": {
+        "content-masked": {
+          "A": 0.0,
+          "bytes": 0,
+          "J": 0.0,
+          "R": 0.0,
+          "terminal_mass": 0.0
+        },
+        "content-none": {
+          "A": 0.018942473531581072,
+          "bytes": 122,
+          "J": 0.05554247353154551,
+          "R": -0.002973360307034767,
+          "terminal_mass": 0.002973360307045425
+        },
+        "masked-none": {
+          "A": 0.018942473531581072,
+          "bytes": 122,
+          "J": 0.05554247353154551,
+          "R": -0.002973360307034767,
+          "terminal_mass": 0.002973360307045425
+        },
+        "cao-none": {
+          "A": 0.0004839870056230211,
+          "bytes": 1163,
+          "J": 0.34938398700563766,
+          "R": 0.0006519263246289597,
+          "terminal_mass": -0.0006519263246289597
+        }
+      }
+    },
+    {
+      "history": 1,
+      "future": 4,
+      "received": true,
+      "reservation": "reserved",
+      "consumed_at": 13.3,
+      "commands_at_consumption": 6,
+      "first_action_change": 16.3,
+      "first_position_change": null,
+      "cao_requests": 11,
+      "cao_delivered": 10,
+      "contrasts": {
+        "content-masked": {
+          "A": 0.0,
+          "bytes": 0,
+          "J": 0.0,
+          "R": 0.0,
+          "terminal_mass": 0.0
+        },
+        "content-none": {
+          "A": 0.018942473531581072,
+          "bytes": 122,
+          "J": 0.05554247353154551,
+          "R": -0.002973360307034767,
+          "terminal_mass": 0.002973360307045425
+        },
+        "masked-none": {
+          "A": 0.018942473531581072,
+          "bytes": 122,
+          "J": 0.05554247353154551,
+          "R": -0.002973360307034767,
+          "terminal_mass": 0.002973360307045425
+        },
+        "cao-none": {
+          "A": 0.0004839870056230211,
+          "bytes": 1163,
+          "J": 0.34938398700563766,
+          "R": 0.0006519263246289597,
+          "terminal_mass": -0.0006519263246289597
+        }
+      }
+    },
+    {
+      "history": 2,
+      "future": 1,
+      "received": true,
+      "reservation": "reserved",
+      "consumed_at": 13.3,
+      "commands_at_consumption": 6,
+      "first_action_change": 13.3,
+      "first_position_change": 13.46,
+      "cao_requests": 11,
+      "cao_delivered": 8,
+      "contrasts": {
+        "content-masked": {
+          "A": 0.028910410164996847,
+          "bytes": 25,
+          "J": 0.036410410164990026,
+          "R": -0.005465682369877989,
+          "terminal_mass": 0.005465682369877101
+        },
+        "content-none": {
+          "A": 0.04316754472228013,
+          "bytes": 163,
+          "J": 0.0920675447222834,
+          "R": -0.008287465655456572,
+          "terminal_mass": 0.008287465655456572
+        },
+        "masked-none": {
+          "A": 0.01425713455728328,
+          "bytes": 138,
+          "J": 0.055657134557293375,
+          "R": -0.002821783285578583,
+          "terminal_mass": 0.002821783285579471
+        },
+        "cao-none": {
+          "A": 0.014257134557226436,
+          "bytes": 1139,
+          "J": 0.35595713455722944,
+          "R": -0.0028217832856007874,
+          "terminal_mass": 0.00282178328560434
+        }
+      }
+    },
+    {
+      "history": 2,
+      "future": 2,
+      "received": true,
+      "reservation": "reserved",
+      "consumed_at": 13.3,
+      "commands_at_consumption": 6,
+      "first_action_change": 13.3,
+      "first_position_change": 13.46,
+      "cao_requests": 11,
+      "cao_delivered": 10,
+      "contrasts": {
+        "content-masked": {
+          "A": 0.028910410164996847,
+          "bytes": 25,
+          "J": 0.036410410164990026,
+          "R": -0.005465682369877989,
+          "terminal_mass": 0.005465682369877101
+        },
+        "content-none": {
+          "A": 0.04316754472228013,
+          "bytes": 163,
+          "J": 0.0920675447222834,
+          "R": -0.008287465655456572,
+          "terminal_mass": 0.008287465655456572
+        },
+        "masked-none": {
+          "A": 0.01425713455728328,
+          "bytes": 138,
+          "J": 0.055657134557293375,
+          "R": -0.002821783285578583,
+          "terminal_mass": 0.002821783285579471
+        },
+        "cao-none": {
+          "A": 0.014257134557226436,
+          "bytes": 1220,
+          "J": 0.38025713455726873,
+          "R": -0.0028217832856007874,
+          "terminal_mass": 0.00282178328560434
+        }
+      }
+    },
+    {
+      "history": 2,
+      "future": 3,
+      "received": true,
+      "reservation": "reserved",
+      "consumed_at": 13.3,
+      "commands_at_consumption": 6,
+      "first_action_change": 13.3,
+      "first_position_change": 13.46,
+      "cao_requests": 11,
+      "cao_delivered": 10,
+      "contrasts": {
+        "content-masked": {
+          "A": 0.028910410164996847,
+          "bytes": 25,
+          "J": 0.036410410164990026,
+          "R": -0.005465682369877989,
+          "terminal_mass": 0.005465682369877101
+        },
+        "content-none": {
+          "A": 0.04316754472228013,
+          "bytes": 163,
+          "J": 0.0920675447222834,
+          "R": -0.008287465655456572,
+          "terminal_mass": 0.008287465655456572
+        },
+        "masked-none": {
+          "A": 0.01425713455728328,
+          "bytes": 138,
+          "J": 0.055657134557293375,
+          "R": -0.002821783285578583,
+          "terminal_mass": 0.002821783285579471
+        },
+        "cao-none": {
+          "A": 0.014257134557226436,
+          "bytes": 1301,
+          "J": 0.4045571345572512,
+          "R": -0.0028217832856007874,
+          "terminal_mass": 0.00282178328560434
+        }
+      }
+    },
+    {
+      "history": 2,
+      "future": 4,
+      "received": false,
+      "reservation": "reserved",
+      "consumed_at": null,
+      "commands_at_consumption": null,
+      "first_action_change": null,
+      "first_position_change": null,
+      "cao_requests": 11,
+      "cao_delivered": 8,
+      "contrasts": {
+        "content-masked": {
+          "A": 0.0,
+          "bytes": 0,
+          "J": 0.0,
+          "R": 0.0,
+          "terminal_mass": 0.0
+        },
+        "content-none": {
+          "A": 0.01425713455728328,
+          "bytes": 57,
+          "J": 0.03135713455731093,
+          "R": -0.002821783285578583,
+          "terminal_mass": 0.002821783285579471
+        },
+        "masked-none": {
+          "A": 0.01425713455728328,
+          "bytes": 57,
+          "J": 0.03135713455731093,
+          "R": -0.002821783285578583,
+          "terminal_mass": 0.002821783285579471
+        },
+        "cao-none": {
+          "A": 0.014257134557226436,
+          "bytes": 1220,
+          "J": 0.38025713455726873,
+          "R": -0.0028217832856007874,
+          "terminal_mass": 0.00282178328560434
+        }
+      }
+    }
+  ]
+}

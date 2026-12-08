@@ -1,0 +1,94 @@
+{
+  "rule": "lowest registered seed in N4/L3/T20/B1024/p.1/dynamic/no-outage profile; compare joint and separated, no outcome-based selection",
+  "case": {
+    "name": "N4_L3_T20_B1024_p0.1_o0_d1",
+    "N": 4,
+    "L": 3.0,
+    "T": 20.0,
+    "B": 1024,
+    "loss": 0.1,
+    "outage": false,
+    "dynamic": true
+  },
+  "seed": 19643300,
+  "records": {
+    "joint": {
+      "complete": true,
+      "path": "experiments/joint_event_20261121/raw/N4_L3_T20_B1024_p0.1_o0_d1/19643300/joint.npz",
+      "sha256": "fbf3f4577d5dc592248311a610e4961bf3302daf845d5b0dd2f44ba4b6f1f655",
+      "qualified": true,
+      "metrics": {
+        "J": 88.61209763711358,
+        "A": 88.40209763711358,
+        "terminal_mass": 3.63894451613603,
+        "task_IP_bytes": 700.0,
+        "bootstrap_IP_bytes": 488.0,
+        "charged_second_bits": {
+          "0": 456,
+          "1": 912,
+          "2": 976,
+          "3": 912,
+          "4": 456,
+          "5": 976,
+          "6": 456,
+          "8": 456
+        },
+        "budget_deferrals": 2,
+        "horizon_or_expiry_rejections": 0,
+        "max_quota_fraction": 0.953125,
+        "mean_quota_fraction": 0.2734375,
+        "mass_balance_max": 7.105427357601002e-15,
+        "expired_nonzero_motion": 0,
+        "setup_cpu": 0.0006906630000000913,
+        "queries": 16,
+        "max_query_cpu_ms": 2.0306979999999974,
+        "max_query_wall_ms": 2.030526055023074
+      }
+    },
+    "separated": {
+      "complete": true,
+      "path": "experiments/joint_event_20261121/raw/N4_L3_T20_B1024_p0.1_o0_d1/19643300/separated.npz",
+      "sha256": "f344de15f8178468b61eac5ae147790d01967cba3bb2c0c5b267516e17278e69",
+      "qualified": true,
+      "metrics": {
+        "J": 93.74285444013049,
+        "A": 93.23495444013048,
+        "terminal_mass": 3.7466057354834836,
+        "task_IP_bytes": 1693.0,
+        "bootstrap_IP_bytes": 488.0,
+        "charged_second_bits": {
+          "0": 976,
+          "1": 784,
+          "2": 648,
+          "3": 784,
+          "4": 648,
+          "5": 784,
+          "6": 648,
+          "7": 784,
+          "8": 648,
+          "9": 784,
+          "10": 648,
+          "11": 784,
+          "12": 648,
+          "13": 784,
+          "14": 328,
+          "16": 784,
+          "17": 648,
+          "18": 784,
+          "19": 648
+        },
+        "budget_deferrals": 22,
+        "horizon_or_expiry_rejections": 3,
+        "max_quota_fraction": 0.953125,
+        "mean_quota_fraction": 0.661328125,
+        "mass_balance_max": 5.329070518200751e-15,
+        "expired_nonzero_motion": 0,
+        "setup_cpu": 0.0006731230000001087,
+        "queries": 13,
+        "max_query_cpu_ms": 1.4490580000001696,
+        "max_query_wall_ms": 1.4486690051853657
+      }
+    }
+  },
+  "scope": "single descriptive illustration, not additional statistical evidence"
+}

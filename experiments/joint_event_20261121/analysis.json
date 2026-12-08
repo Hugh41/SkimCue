@@ -1,0 +1,693 @@
+{
+  "complete": true,
+  "scope": "Exploratory new averaged-gait scalable FV engine/new wire profile, not old four-robot confirmation or SOTA reproduction. Six seedclusters,14profiles,4policies; equal-profile paired RELATIVE changes avoid letting larger-domain absolute J dominate. All first CPUfailures retained. No pooled historical data or posthoc favorable-condition selection.",
+  "summaries": {
+    "periodic": {
+      "J": 1068.2802022433893,
+      "qualified": 84,
+      "runs": 84,
+      "max_cpu_ms": 0.823966999999648,
+      "max_wall_ms": 0.8240389870479703,
+      "bytes": 10634.845238095239,
+      "budget_deferrals": 4431,
+      "max_utilization": 0.9777777777777777
+    },
+    "age": {
+      "J": 1070.9595446967471,
+      "qualified": 84,
+      "runs": 84,
+      "max_cpu_ms": 0.9934130000033292,
+      "max_wall_ms": 1.0549700818955898,
+      "bytes": 10609.488095238095,
+      "budget_deferrals": 4919,
+      "max_utilization": 0.9777777777777777
+    },
+    "separated": {
+      "J": 1057.2375071624958,
+      "qualified": 84,
+      "runs": 84,
+      "max_cpu_ms": 2.9141370000012046,
+      "max_wall_ms": 2.9181779827922583,
+      "bytes": 7780.428571428572,
+      "budget_deferrals": 1730,
+      "max_utilization": 0.9777777777777777
+    },
+    "joint": {
+      "J": 1043.3818164506208,
+      "qualified": 84,
+      "runs": 84,
+      "max_cpu_ms": 3.6444209999970667,
+      "max_wall_ms": 3.6447830498218536,
+      "bytes": 2743.904761904762,
+      "budget_deferrals": 234,
+      "max_utilization": 0.9777777777777777
+    }
+  },
+  "contrasts": [
+    {
+      "reference": "periodic",
+      "metric": "J",
+      "mean_percent": -3.789174303793606,
+      "simultaneous95": [
+        -5.326349222583824,
+        -2.251999385003388
+      ],
+      "seed_means": [
+        -3.9400141384614806,
+        -4.059266357015757,
+        -4.950718942521855,
+        -3.250126006314389,
+        -2.344958244744457,
+        -4.189962133703695
+      ]
+    },
+    {
+      "reference": "periodic",
+      "metric": "terminal",
+      "mean_percent": -1.8326905175382855,
+      "simultaneous95": [
+        -4.8901448002741175,
+        1.2247637651975465
+      ],
+      "seed_means": [
+        -1.8152023688723975,
+        -2.7482636126227846,
+        -4.072537980579851,
+        -0.7522012723219357,
+        1.0144558603024938,
+        -2.622393731135239
+      ]
+    },
+    {
+      "reference": "age",
+      "metric": "J",
+      "mean_percent": -4.309261735261997,
+      "simultaneous95": [
+        -5.9972439841599945,
+        -2.621279486364
+      ],
+      "seed_means": [
+        -4.327698948380852,
+        -4.669738852641922,
+        -5.5986824497173675,
+        -3.7433971577845293,
+        -2.7380612248709073,
+        -4.777991778176408
+      ]
+    },
+    {
+      "reference": "age",
+      "metric": "terminal",
+      "mean_percent": -2.468418592461392,
+      "simultaneous95": [
+        -5.678029136913656,
+        0.7411919519908721
+      ],
+      "seed_means": [
+        -1.871625888718531,
+        -3.321194519409513,
+        -5.076973380291941,
+        -1.419420811274901,
+        0.2728325241192834,
+        -3.3941294791927534
+      ]
+    },
+    {
+      "reference": "separated",
+      "metric": "J",
+      "mean_percent": -2.3350138486060454,
+      "simultaneous95": [
+        -4.485045595229005,
+        -0.1849821019830853
+      ],
+      "seed_means": [
+        -3.333019178132669,
+        -2.348363390351356,
+        -4.051852149707682,
+        -1.3173857923094452,
+        -0.6589006177466931,
+        -2.3005619633884273
+      ]
+    },
+    {
+      "reference": "separated",
+      "metric": "terminal",
+      "mean_percent": 0.46713106228812173,
+      "simultaneous95": [
+        -3.002044384716039,
+        3.936306509292282
+      ],
+      "seed_means": [
+        -1.1232498496860883,
+        0.030918476293720052,
+        -1.8963696498625848,
+        1.9818321010519493,
+        3.5702240151634177,
+        0.23943128076831677
+      ]
+    }
+  ],
+  "per_case": {
+    "N4_L3_T20_B3000_p0.1_o0_d1": {
+      "periodic": {
+        "J": 86.1584853692829,
+        "A": 84.14998536928289,
+        "terminal_mass": 3.3145816837440947,
+        "bytes": 6695.0,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "age": {
+        "J": 85.9755117698138,
+        "A": 83.9976617698138,
+        "terminal_mass": 3.275186193895751,
+        "bytes": 6592.833333333333,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "separated": {
+        "J": 88.40668341813061,
+        "A": 87.73188341813061,
+        "terminal_mass": 3.423180606897254,
+        "bytes": 2249.3333333333335,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "joint": {
+        "J": 85.75742445558939,
+        "A": 85.41107445558937,
+        "terminal_mass": 3.4843295973905195,
+        "bytes": 1154.5,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      }
+    },
+    "N4_L3_T20_B1800_p0.1_o0_d1": {
+      "periodic": {
+        "J": 87.85234865621156,
+        "A": 86.77879865621156,
+        "terminal_mass": 3.3981546592292475,
+        "bytes": 3578.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 207
+      },
+      "age": {
+        "J": 88.66566284107994,
+        "A": 87.50146284107994,
+        "terminal_mass": 3.3518774931029722,
+        "bytes": 3880.6666666666665,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 237
+      },
+      "separated": {
+        "J": 88.35479885941697,
+        "A": 87.68654885941696,
+        "terminal_mass": 3.407446102530587,
+        "bytes": 2227.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 16
+      },
+      "joint": {
+        "J": 86.68072648739098,
+        "A": 86.35027648739099,
+        "terminal_mass": 3.5346319526258156,
+        "bytes": 1101.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 15
+      }
+    },
+    "N4_L3_T20_B1024_p0.1_o0_d1": {
+      "periodic": {
+        "J": 96.83374937910206,
+        "A": 96.21169937910206,
+        "terminal_mass": 4.089295296299706,
+        "bytes": 2073.5,
+        "qualified": 6,
+        "max_utilization": 0.953125,
+        "deferrals": 357
+      },
+      "age": {
+        "J": 97.0072717018579,
+        "A": 96.3628717018579,
+        "terminal_mass": 4.126523709019131,
+        "bytes": 2148.0,
+        "qualified": 6,
+        "max_utilization": 0.953125,
+        "deferrals": 384
+      },
+      "separated": {
+        "J": 93.76944707258913,
+        "A": 93.21389707258912,
+        "terminal_mass": 3.687060720477341,
+        "bytes": 1851.8333333333333,
+        "qualified": 6,
+        "max_utilization": 0.953125,
+        "deferrals": 128
+      },
+      "joint": {
+        "J": 86.01351972326871,
+        "A": 85.79941972326873,
+        "terminal_mass": 3.4884486337848792,
+        "bytes": 713.6666666666666,
+        "qualified": 6,
+        "max_utilization": 0.953125,
+        "deferrals": 14
+      }
+    },
+    "N4_L3_T20_B1800_p0.3_o0_d1": {
+      "periodic": {
+        "J": 90.19466647959528,
+        "A": 89.22426647959527,
+        "terminal_mass": 3.480302090354096,
+        "bytes": 3234.6666666666665,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 203
+      },
+      "age": {
+        "J": 91.06718821299324,
+        "A": 90.07858821299324,
+        "terminal_mass": 3.5407695717545535,
+        "bytes": 3295.3333333333335,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 228
+      },
+      "separated": {
+        "J": 91.34315487155669,
+        "A": 90.70040487155671,
+        "terminal_mass": 3.595638174804416,
+        "bytes": 2142.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 9
+      },
+      "joint": {
+        "J": 88.074837255774,
+        "A": 87.789037255774,
+        "terminal_mass": 3.4984786081076353,
+        "bytes": 952.6666666666666,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 12
+      }
+    },
+    "N4_L3_T20_B1800_p0.1_o1_d1": {
+      "periodic": {
+        "J": 88.60380705201584,
+        "A": 87.58770705201584,
+        "terminal_mass": 3.362614291945483,
+        "bytes": 3387.0,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 209
+      },
+      "age": {
+        "J": 89.02537271193053,
+        "A": 87.99782271193054,
+        "terminal_mass": 3.388161829713655,
+        "bytes": 3425.1666666666665,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 222
+      },
+      "separated": {
+        "J": 89.00196565756609,
+        "A": 88.35196565756608,
+        "terminal_mass": 3.4016296439338607,
+        "bytes": 2166.6666666666665,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 15
+      },
+      "joint": {
+        "J": 86.72090635780751,
+        "A": 86.4066563578075,
+        "terminal_mass": 3.5220922617350396,
+        "bytes": 1047.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 15
+      }
+    },
+    "N4_L3_T20_B1800_p0.1_o0_d0": {
+      "periodic": {
+        "J": 76.70463574715612,
+        "A": 75.63488574715613,
+        "terminal_mass": 2.5203625892658392,
+        "bytes": 3565.8333333333335,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 209
+      },
+      "age": {
+        "J": 77.6306981874947,
+        "A": 76.4693481874947,
+        "terminal_mass": 2.5281635053316966,
+        "bytes": 3871.1666666666665,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 238
+      },
+      "separated": {
+        "J": 76.98237652319914,
+        "A": 76.30677652319915,
+        "terminal_mass": 2.543921839113863,
+        "bytes": 2252.0,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 15
+      },
+      "joint": {
+        "J": 74.7715840727103,
+        "A": 74.43908407271029,
+        "terminal_mass": 2.6043759920227836,
+        "bytes": 1108.3333333333333,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 19
+      }
+    },
+    "N8_L6_T60_B3000_p0.1_o0_d1": {
+      "periodic": {
+        "J": 1033.1730285754147,
+        "A": 1027.2628785754148,
+        "terminal_mass": 15.878354889404228,
+        "bytes": 19700.5,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "age": {
+        "J": 1025.792395900584,
+        "A": 1019.885295900584,
+        "terminal_mass": 15.668793820219177,
+        "bytes": 19690.333333333332,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "separated": {
+        "J": 1078.1217499308998,
+        "A": 1074.5251499308995,
+        "terminal_mass": 16.83156713791466,
+        "bytes": 11988.666666666666,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "joint": {
+        "J": 1058.642063123017,
+        "A": 1057.4661631230167,
+        "terminal_mass": 16.706249013766335,
+        "bytes": 3919.6666666666665,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      }
+    },
+    "N8_L6_T60_B1800_p0.1_o0_d1": {
+      "periodic": {
+        "J": 1167.5672268786882,
+        "A": 1164.3853768786882,
+        "terminal_mass": 18.116026134402116,
+        "bytes": 10606.166666666666,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 652
+      },
+      "age": {
+        "J": 1179.6513987112805,
+        "A": 1176.5873487112806,
+        "terminal_mass": 18.66624641503255,
+        "bytes": 10213.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 749
+      },
+      "separated": {
+        "J": 1088.4824033220482,
+        "A": 1085.6150033220483,
+        "terminal_mass": 16.656090393207073,
+        "bytes": 9558.0,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 293
+      },
+      "joint": {
+        "J": 1068.0727983072838,
+        "A": 1067.0669483072836,
+        "terminal_mass": 16.57739029965928,
+        "bytes": 3352.8333333333335,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 45
+      }
+    },
+    "N8_L6_T60_B1800_p0.3_o0_d1": {
+      "periodic": {
+        "J": 1176.2070988762655,
+        "A": 1173.4274488762655,
+        "terminal_mass": 18.36353391183435,
+        "bytes": 9265.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 628
+      },
+      "age": {
+        "J": 1188.2252948939652,
+        "A": 1185.582444893965,
+        "terminal_mass": 18.83431939525179,
+        "bytes": 8809.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 711
+      },
+      "separated": {
+        "J": 1097.8853855234208,
+        "A": 1095.2166355234208,
+        "terminal_mass": 16.91761687368035,
+        "bytes": 8895.833333333334,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 322
+      },
+      "joint": {
+        "J": 1082.4984545894924,
+        "A": 1081.4140545894925,
+        "terminal_mass": 16.707983660511474,
+        "bytes": 3614.6666666666665,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 25
+      }
+    },
+    "N8_L6_T60_B1800_p0.1_o1_d1": {
+      "periodic": {
+        "J": 1170.4114702995196,
+        "A": 1167.4681202995196,
+        "terminal_mass": 18.27667227169071,
+        "bytes": 9811.166666666666,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 642
+      },
+      "age": {
+        "J": 1179.3638487112805,
+        "A": 1176.5873487112806,
+        "terminal_mass": 18.66624641503255,
+        "bytes": 9255.0,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 752
+      },
+      "separated": {
+        "J": 1094.496136629462,
+        "A": 1091.8059866294618,
+        "terminal_mass": 16.744469352431324,
+        "bytes": 8967.166666666666,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 300
+      },
+      "joint": {
+        "J": 1069.428530358827,
+        "A": 1068.387580358827,
+        "terminal_mass": 16.542610781823534,
+        "bytes": 3469.8333333333335,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 50
+      }
+    },
+    "N16_L9_T90_B3000_p0.1_o0_d1": {
+      "periodic": {
+        "J": 3783.8512293598956,
+        "A": 3774.893079359896,
+        "terminal_mass": 44.62760378568783,
+        "bytes": 29860.5,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "age": {
+        "J": 3766.730511613348,
+        "A": 3757.783611613348,
+        "terminal_mass": 44.58103208840257,
+        "bytes": 29823.0,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "separated": {
+        "J": 3849.823187595623,
+        "A": 3843.6906375956237,
+        "terminal_mass": 44.81038887802356,
+        "bytes": 20441.833333333332,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "joint": {
+        "J": 3838.001104770496,
+        "A": 3836.289204770497,
+        "terminal_mass": 45.04800310949117,
+        "bytes": 5706.333333333333,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      }
+    },
+    "N16_L9_T90_B3000_p0.3_o1_d1": {
+      "periodic": {
+        "J": 3867.423435811279,
+        "A": 3859.661935811279,
+        "terminal_mass": 44.801629439722944,
+        "bytes": 25871.666666666668,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "age": {
+        "J": 3856.0196574111583,
+        "A": 3848.3173074111587,
+        "terminal_mass": 44.727014234884734,
+        "bytes": 25674.5,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "separated": {
+        "J": 3952.7947962273247,
+        "A": 3947.8036462273244,
+        "terminal_mass": 45.45255425401575,
+        "bytes": 16637.166666666668,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      },
+      "joint": {
+        "J": 3890.185051543822,
+        "A": 3888.2614515438213,
+        "terminal_mass": 45.15849620720775,
+        "bytes": 6412.0,
+        "qualified": 6,
+        "max_utilization": 0.9546666666666667,
+        "deferrals": 0
+      }
+    },
+    "N4_L6_T60_B1800_p0.1_o0_d1": {
+      "periodic": {
+        "J": 1225.7371892509586,
+        "A": 1222.4672392509585,
+        "terminal_mass": 18.755844888638492,
+        "bytes": 10899.833333333334,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 563
+      },
+      "age": {
+        "J": 1263.0293731566999,
+        "A": 1259.5615731567002,
+        "terminal_mass": 19.32224311395918,
+        "bytes": 11559.333333333334,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 638
+      },
+      "separated": {
+        "J": 1194.1765604200693,
+        "A": 1191.348260420069,
+        "terminal_mass": 18.58095979805952,
+        "bytes": 9427.666666666666,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 268
+      },
+      "joint": {
+        "J": 1163.901304839644,
+        "A": 1162.997404839644,
+        "terminal_mass": 18.503916006251966,
+        "bytes": 3013.0,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 25
+      }
+    },
+    "N16_L6_T60_B1800_p0.1_o0_d1": {
+      "periodic": {
+        "J": 1005.2044596720649,
+        "A": 1002.1030596720649,
+        "terminal_mass": 15.77656621047746,
+        "bytes": 10338.0,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 761
+      },
+      "age": {
+        "J": 1005.2494399309725,
+        "A": 1002.1610899309723,
+        "terminal_mass": 15.77823069057753,
+        "bytes": 10294.5,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 760
+      },
+      "separated": {
+        "J": 917.6864542236361,
+        "A": 914.650504223636,
+        "terminal_mass": 13.471735400123208,
+        "bytes": 10119.833333333334,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 364
+      },
+      "joint": {
+        "J": 928.5971244235676,
+        "A": 927.7426744235676,
+        "terminal_mass": 14.397685741467216,
+        "bytes": 2848.1666666666665,
+        "qualified": 6,
+        "max_utilization": 0.9777777777777777,
+        "deferrals": 14
+      }
+    }
+  },
+  "named_exploratory_support": {
+    "periodic": false,
+    "age": true,
+    "separated": false
+  },
+  "family": 6,
+  "df": 5,
+  "plan_sha256": "dae9bb97b0191a8e08acbc3148499fc417a4a4f3556087d9df5a4f8b433d6006",
+  "groups_sha256": "01e28e613356439b8d592567750282745514548d7d4466aefc354e3b682ea766"
+}

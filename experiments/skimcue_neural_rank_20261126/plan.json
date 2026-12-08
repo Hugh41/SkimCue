@@ -1,0 +1,47 @@
+{
+  "scope": "Candidate screening uses separate development trials.",
+  "case": {
+    "name": "N8_B1024",
+    "N": 8,
+    "L": 6.0,
+    "T": 60.0,
+    "B": 1024,
+    "loss": 0.1,
+    "outage": false,
+    "dynamic": true,
+    "source_count": 2
+  },
+  "training": [
+    19683500,
+    19683501,
+    19683502,
+    19683503,
+    19683504,
+    19683505,
+    19683506,
+    19683507,
+    19683508,
+    19683509
+  ],
+  "development": [
+    19683520,
+    19683521,
+    19683522,
+    19683523,
+    19683524,
+    19683525
+  ],
+  "shortlist": 4,
+  "controls": [
+    "exact",
+    "linear",
+    "neural"
+  ],
+  "epochs": 90,
+  "comparison": "The linear and neural rankers score the same public features. Both retain a wait intent and exactly score up to four feasible intents; exact scores the full bank.",
+  "source_sha256": {
+    "code/maintenance/run_skimcue_neural_rank_20261126.py": "4349cc5e11b209ea3a4ace0fdc1cf3407be0eb5b121fd040a7a8811ce59ce1be",
+    "experiments/skimcue_tight_quota_20261126/plan.json": "c2d2e73b7478d1c4430d8512052622400ef1cebe2a2639f0940a2f234cab0219",
+    "code/pinn/skimcue_tight_quota_20261126.py": "a9697ae5315ff6329809e03c65147837348968623fe23ddc273f45838bdad9c4"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "worlds/coastal_cleanup.wbt": "5887b2c5a27f250f873a560520d3be64147f8b2e45687955ec8ad2f69c21a3f6",
+  "protos/BaySkimmer.proto": "30c6b3d471179170ca3d18901fb63366fead22d7b04cc79463455da774485315",
+  "protos/WhiteCatamaranBody.proto": "7b16f5f3d5a23aa44ee05d2d03f9667085ce1bcf937e58406a70c3e59f5c376f",
+  "controllers/bay/bay.py": "fc96fc79c60166ddfacd0204562fce88f22d358c747758c38669a80c12f78a8f",
+  "controllers/bay/navigation.py": "3225fdeab26438c7fc2c1861040027bb52a80c89d7d1af452baa76d0772fc7e0",
+  "controllers/bay/paid_report.py": "e71591dd60c88fc877bfa6730df8555a7a729422761f01909d449e0a8c668573",
+  "run_paid_report.py": "a82c9691e2eda991c2a73dd97924ec07c568ae409d9cb3307d33866b513c7205"
+}
